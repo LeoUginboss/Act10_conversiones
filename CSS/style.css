@@ -1,0 +1,36 @@
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  background-image: url(../Images/Divisas.jpg);
+  color: #333;
+  background-size: 100% auto;
+}
+
+header {
+  background-image: url(../Images/divisas.jpeg);
+  color: rgb(248, 244, 244);
+  text-align: center;
+  padding: 1.5em;
+}
+
+.container {
+  display: flex;
+  justify-content: space-around;
+  margin: 2em;
+  flex-wrap: wrap;
+}
+
+section {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0px 2px 8px rgba(0,0,0,0.1);
+  padding: 20px;
+  width: 40%;
+  min-width: 300px;
+}
+
+label {
+  display: block;
+  margin-top: 10px;
+}
